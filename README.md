@@ -1,6 +1,6 @@
-### Hi, I'm 张延辉 (zhangyanhui) 👋
+### Hi, I'm zhangyanhui 👋
 
-长期做 Java / 后端与全栈开发，近年主要精力在 **AI 应用落地**：LLM 智能体、IDE 插件、微信小程序。喜欢把大模型能力做成日常真正用得上的工具，而不只是 Demo。
+长期做 Java / 后端与全栈开发，近年主要精力在 **AI 应用落地**：LLM 智能体、IDE 插件、微信小程序。喜欢把大模型能力做成日常真正用得上的工具。
 
 - 🔧 主要技术栈：Java / Spring Boot / Spring Cloud、Python、TypeScript / JavaScript、Kotlin、微信小程序
 - 🤖 关注方向：AI Agent、LLM 工具链、IDE 插件、OCR / 内容生成
